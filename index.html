@@ -150,6 +150,13 @@
     color: var(--accent); font-size: 13px; font-weight: 500; transition: gap 0.2s;
   }
   .projeto-link:hover { gap: 10px; }
+  .projeto-links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .projeto-tag-dev {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(63,185,80,0.1); border: 1px solid rgba(63,185,80,0.3);
+    color: var(--accent-green); padding: 3px 10px; border-radius: 4px;
+    font-size: 11px; font-family: 'Fira Code', monospace; margin-bottom: 12px;
+  }
   .projeto-num-big {
     font-family: 'Fira Code', monospace; font-size: 48px;
     font-weight: 700; color: var(--border); line-height: 1; user-select: none;
@@ -264,9 +271,9 @@
   <h1>Luiz Fernando <span>Barros</span></h1>
   <div class="hero-role">// Desenvolvedor Full Stack</div>
   <p class="hero-desc">
-    Formando em Análise e Desenvolvimento de Sistemas.
+    Tecnólogo em Análise e Desenvolvimento de Sistemas.
     Construo sistemas completos do banco de dados ao frontend —
-    com Node.js, Express, MySQL e JavaScript.
+    com Node.js, Python, JavaScript, MySQL e Firebase. Também desenvolvo jogos na Unity.
   </p>
   <div class="hero-cta">
     <a href="#projetos" class="btn-primary">Ver projetos →</a>
@@ -276,11 +283,14 @@
   <div class="stack-row">
     <span class="chip">Node.js</span>
     <span class="chip">Express</span>
+    <span class="chip">Python</span>
+    <span class="chip">FastAPI</span>
     <span class="chip">MySQL</span>
+    <span class="chip">Firebase</span>
     <span class="chip">JavaScript</span>
     <span class="chip">HTML5</span>
     <span class="chip">CSS3</span>
-    <span class="chip">JWT</span>
+    <span class="chip">Unity / C#</span>
     <span class="chip">Git</span>
   </div>
 </div>
@@ -295,8 +305,8 @@
   </div>
   <div class="sobre-grid reveal">
     <div class="sobre-text">
-      <p>Tenho 22 anos, moro em <strong>Campo Grande — MS</strong> e estou no <strong>último semestre de ADS</strong> na Faculdade Insted.</p>
-      <p>Meu projeto principal é o <strong>QRUP</strong>, um sistema completo de catálogo e e-commerce com painel administrativo, autenticação JWT, importação de NF-e via XML e relatórios gerenciais com exportação em PDF.</p>
+      <p>Moro em <strong>Campo Grande — MS</strong> e sou <strong>formado em Análise e Desenvolvimento de Sistemas</strong> pela Faculdade Insted (2026).</p>
+      <p>Desenvolvo sistemas web completos, com autenticação, APIs REST, banco de dados e deploy na nuvem — como o <strong>QRUP</strong>, o <strong>Controle de Pneus</strong> e o <strong>FinanceAI</strong>. Também crio jogos: o <strong>Dama Online</strong> já está publicado no itch.io.</p>
       <p>Busco minha primeira oportunidade como <strong>desenvolvedor júnior</strong>, estágio ou freelance. Tenho disponibilidade imediata.</p>
     </div>
     <div class="sobre-info">
@@ -306,7 +316,7 @@
       </div>
       <div class="info-item">
         <span class="info-icon">🎓</span>
-        <div><span class="info-label">formação</span><span class="info-value">ADS — Faculdade Insted (último semestre)</span></div>
+        <div><span class="info-label">formação</span><span class="info-value">Tecnólogo em ADS — Faculdade Insted (2026)</span></div>
       </div>
       <div class="info-item">
         <span class="info-icon">💼</span>
@@ -347,26 +357,74 @@
 
   <div class="projeto-card reveal">
     <div>
-      <h3>Clone Spotify — Jornada Full Stack</h3>
-      <p>Reprodução da interface do Spotify com HTML, CSS e JavaScript puro. Foco em layout responsivo e fidelidade visual ao produto original.</p>
+      <h3>Controle de Pneus e Frota</h3>
+      <p>Sistema web feito a partir da demanda de uma empresa do setor de obras para controlar pneus, frota, estoque e recapagens. Login com perfis de acesso, histórico completo de cada pneu (13 tipos de movimentação), gestão de obras e veículos, relatórios com indicadores e tema claro/escuro.</p>
       <div class="projeto-techs">
-        <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span>
+        <span class="tech-tag">JavaScript</span><span class="tech-tag">Firebase Auth</span>
+        <span class="tech-tag">Firestore</span><span class="tech-tag">Firebase Hosting</span>
+        <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
       </div>
-      <a href="https://github.com/LuizVfer/Jornada-full-stack-spotify" target="_blank" class="projeto-link">Ver no GitHub →</a>
+      <div class="projeto-links">
+        <a href="https://controle-de-pneus-79051.web.app" target="_blank" class="projeto-link">Ver online →</a>
+        <a href="https://github.com/LuizVfer/controle-pneus" target="_blank" class="projeto-link">Ver no GitHub →</a>
+      </div>
     </div>
     <div class="projeto-num-big">02</div>
   </div>
 
   <div class="projeto-card reveal">
     <div>
-      <h3>Jogos — GameMaker</h3>
-      <p>Coleção de jogos desenvolvidos durante o curso NoNeClass (200h): Pong, Flappy Bird e Space Shooter. Implementação de física, colisão e sistema de pontuação.</p>
+      <h3>FinanceAI — Finanças Pessoais</h3>
+      <p>Sistema de finanças pessoais com API REST em FastAPI, orçamentos, transações recorrentes e recursos com inteligência artificial (API do Gemini). Testes automatizados com pytest e deploy no Render.</p>
       <div class="projeto-techs">
-        <span class="tech-tag">Game Maker</span><span class="tech-tag">GML</span>
+        <span class="tech-tag">Python</span><span class="tech-tag">FastAPI</span>
+        <span class="tech-tag">Firebase</span><span class="tech-tag">Gemini API</span>
+        <span class="tech-tag">pytest</span><span class="tech-tag">JavaScript</span>
       </div>
-      <a href="https://github.com/LuizVfer" target="_blank" class="projeto-link">Ver no GitHub →</a>
+      <div class="projeto-links">
+        <a href="https://financeai-web-ce5n.onrender.com" target="_blank" class="projeto-link">Ver online →</a>
+        <a href="https://github.com/LuizVfer/FinanceAI" target="_blank" class="projeto-link">Ver no GitHub →</a>
+      </div>
     </div>
     <div class="projeto-num-big">03</div>
+  </div>
+
+  <div class="projeto-card reveal">
+    <div>
+      <h3>Dama Online — Jogo publicado</h3>
+      <p>Jogo de dama brasileira para Windows com partidas online por código de sala (Unity Relay), modo contra o computador com 3 níveis de dificuldade e modo para dois no mesmo PC. Regras completas, roleta de sorteio, 4 temas de tabuleiro e sons.</p>
+      <div class="projeto-techs">
+        <span class="tech-tag">Unity</span><span class="tech-tag">C#</span>
+        <span class="tech-tag">Unity Relay</span><span class="tech-tag">Multiplayer</span>
+      </div>
+      <a href="https://luizvfer.itch.io/dama-online" target="_blank" class="projeto-link">Jogar no itch.io →</a>
+    </div>
+    <div class="projeto-num-big">04</div>
+  </div>
+
+  <div class="projeto-card reveal">
+    <div>
+      <div class="projeto-tag-dev">● Em desenvolvimento</div>
+      <h3>Kindlebound — Roguelite co-op online</h3>
+      <p>Jogo top-down para PC com até 4 jogadores online. Host autoritativo para dano e vida, armas, classes e habilidades orientadas a dados (ScriptableObjects), 8 efeitos de status com reações entre eles e localização em português e inglês desde o início.</p>
+      <div class="projeto-techs">
+        <span class="tech-tag">Unity 6</span><span class="tech-tag">C#</span>
+        <span class="tech-tag">Netcode for GameObjects</span><span class="tech-tag">URP 2D</span>
+      </div>
+    </div>
+    <div class="projeto-num-big">05</div>
+  </div>
+
+  <div class="projeto-card reveal">
+    <div>
+      <h3>Jogos em GameMaker e game jams</h3>
+      <p>Pequenas Escolhas e Temporal Fissure, feitos para game jams (sistema de escolhas, consequências, diálogos e vários capítulos), além de Pong, Flappy Bird, Space Shooter e TopDown Shooter, feitos no curso NoNeClass (200h).</p>
+      <div class="projeto-techs">
+        <span class="tech-tag">GameMaker</span><span class="tech-tag">GML</span>
+      </div>
+      <a href="https://github.com/LuizVfer/Pequenas-Escolhas" target="_blank" class="projeto-link">Ver no GitHub →</a>
+    </div>
+    <div class="projeto-num-big">06</div>
   </div>
 </section>
 
@@ -384,7 +442,9 @@
       <div class="skill-list">
         <div class="skill-row"><span class="skill-name">Node.js</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">Express</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div></div></div>
+        <div class="skill-row"><span class="skill-name">Python / FastAPI</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">MySQL</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
+        <div class="skill-row"><span class="skill-name">Firebase</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">REST API</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">JWT / Auth</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
       </div>
@@ -398,9 +458,10 @@
       </div>
     </div>
     <div class="skill-card">
-      <h4>🛠️ Ferramentas</h4>
+      <h4>🛠️ Ferramentas e Jogos</h4>
       <div class="skill-list">
         <div class="skill-row"><span class="skill-name">Git / GitHub</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
+        <div class="skill-row"><span class="skill-name">Unity / C#</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">Pacote Office</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div></div></div>
         <div class="skill-row"><span class="skill-name">Game Maker</span><div class="skill-dots"><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot filled"></div><div class="skill-dot"></div><div class="skill-dot"></div></div></div>
       </div>
@@ -418,7 +479,11 @@
   </div>
   <div class="reveal">
     <div class="exp-item">
-      <div class="exp-left"><span class="exp-periodo">2024 — Atualmente</span><span class="exp-empresa">WRP Telecom</span></div>
+      <div class="exp-left"><span class="exp-periodo">Abr/2026 — Atualmente</span><span class="exp-empresa">Casa do Morango</span></div>
+      <div class="exp-right"><h3>Motorista</h3><p>Entregas, carga e descarga e organização de mercadorias, com responsabilidade por rotas e prazos.</p></div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-left"><span class="exp-periodo">2024 — Abr/2026</span><span class="exp-empresa">WRP Telecom</span></div>
       <div class="exp-right"><h3>Auxiliar de Escritório</h3><p>Organização de planilhas, cadastro de vendas e geração de relatórios. Uso diário do Pacote Office e sistemas internos da empresa.</p></div>
     </div>
     <div class="exp-item">
@@ -426,8 +491,8 @@
       <div class="exp-right"><h3>Ajudante de Logística</h3><p>Preparação de cargas e entregas, organização de estoque e controle de pedidos.</p></div>
     </div>
     <div class="exp-item">
-      <div class="exp-left"><span class="exp-periodo">2024 — 2026</span><span class="exp-empresa">Faculdade Insted</span></div>
-      <div class="exp-right"><h3>Análise e Desenvolvimento de Sistemas</h3><p>Último semestre. Desenvolvimento de sistemas, banco de dados, engenharia de software e projeto integrador (QRUP).</p></div>
+      <div class="exp-left"><span class="exp-periodo">Fev/2024 — Jul/2026</span><span class="exp-empresa">Faculdade Insted</span></div>
+      <div class="exp-right"><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>Curso concluído em julho de 2026. Desenvolvimento de sistemas, banco de dados, engenharia de software e projeto integrador (QRUP).</p></div>
     </div>
   </div>
 
@@ -441,6 +506,10 @@
     <div class="cert-item"><div class="cert-icon">☕</div><div><div class="cert-name">Java Básico</div><div class="cert-info">Curso em Vídeo · 40h · Out/2024</div></div></div>
     <div class="cert-item"><div class="cert-icon">🌐</div><div><div class="cert-name">HTML5 e CSS3: Módulo 1</div><div class="cert-info">Curso em Vídeo · 40h · Abr/2025</div></div></div>
     <div class="cert-item"><div class="cert-icon">🤖</div><div><div class="cert-name">Imersão Dev com Google Gemini</div><div class="cert-info">Alura · 4h · Set/2024</div></div></div>
+    <div class="cert-item"><div class="cert-icon">⚙️</div><div><div class="cert-name">Imersão Dev Back-end</div><div class="cert-info">Alura e Google · Jan/2025</div></div></div>
+    <div class="cert-item"><div class="cert-icon">🧩</div><div><div class="cert-name">Jornada Full Stack</div><div class="cert-info">Hashtag Treinamentos · 8h · Fev/2025</div></div></div>
+    <div class="cert-item"><div class="cert-icon">📊</div><div><div class="cert-name">Excel</div><div class="cert-info">Curso em Vídeo · 40h · Out/2025</div></div></div>
+    <div class="cert-item"><div class="cert-icon">🖥️</div><div><div class="cert-name">Hardware</div><div class="cert-info">Curso em Vídeo · 20h · Jul/2024</div></div></div>
   </div>
 </section>
 
@@ -463,6 +532,10 @@
       <a href="https://github.com/LuizVfer" target="_blank" class="contato-link">
         <div class="contato-link-icon">🐙</div>
         <div><span class="contato-link-label">github</span><span class="contato-link-value">github.com/LuizVfer</span></div>
+      </a>
+      <a href="https://luizvfer.itch.io" target="_blank" class="contato-link">
+        <div class="contato-link-icon">🎮</div>
+        <div><span class="contato-link-label">itch.io</span><span class="contato-link-value">luizvfer.itch.io</span></div>
       </a>
       <a href="https://wa.me/5567992181941" target="_blank" class="contato-link">
         <div class="contato-link-icon">💬</div>
